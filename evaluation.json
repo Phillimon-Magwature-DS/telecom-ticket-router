@@ -1,0 +1,141 @@
+{
+  "test_size": 25,
+  "auto_routed": 15,
+  "correct_auto_routes": 15,
+  "reviewed": 10,
+  "auto_route_accuracy": 1.0,
+  "macro_f1": 0.8031746031746032,
+  "majority_baseline_accuracy": 0.2,
+  "accuracy": 0.8,
+  "thresholds": {
+    "similarity": 0.45,
+    "margin": 0.15
+  },
+  "cases": [
+    {
+      "text": "The whole street has lost network coverage",
+      "expected": "network",
+      "predicted": "network"
+    },
+    {
+      "text": "4G connects but internet pages crawl",
+      "expected": "network",
+      "predicted": "network"
+    },
+    {
+      "text": "People cannot hear me when I call",
+      "expected": "network",
+      "predicted": "review"
+    },
+    {
+      "text": "We have had zero bars in Mkoba all morning",
+      "expected": "network",
+      "predicted": "review"
+    },
+    {
+      "text": "My phone loses signal on every call",
+      "expected": "network",
+      "predicted": "review"
+    },
+    {
+      "text": "My invoice includes last month's payment again",
+      "expected": "billing",
+      "predicted": "review"
+    },
+    {
+      "text": "Why is my prepaid balance lower every morning?",
+      "expected": "billing",
+      "predicted": "billing"
+    },
+    {
+      "text": "Please check the roaming fees on this bill",
+      "expected": "billing",
+      "predicted": "billing"
+    },
+    {
+      "text": "I was billed for something I cancelled",
+      "expected": "billing",
+      "predicted": "billing"
+    },
+    {
+      "text": "Someone deducted airtime twice for one SMS",
+      "expected": "billing",
+      "predicted": "billing"
+    },
+    {
+      "text": "My WhatsApp package expired before midnight",
+      "expected": "bundles",
+      "predicted": "bundles"
+    },
+    {
+      "text": "Can my unused data roll over next week?",
+      "expected": "bundles",
+      "predicted": "review"
+    },
+    {
+      "text": "I paid for 2GB but my allocation shows zero",
+      "expected": "bundles",
+      "predicted": "bundles"
+    },
+    {
+      "text": "How do I stop bundle auto renewal?",
+      "expected": "bundles",
+      "predicted": "bundles"
+    },
+    {
+      "text": "Where can I see my remaining megabytes?",
+      "expected": "bundles",
+      "predicted": "bundles"
+    },
+    {
+      "text": "The recipient is still waiting for the money I sent",
+      "expected": "mobile_money",
+      "predicted": "mobile_money"
+    },
+    {
+      "text": "Cash in at the kiosk never reached my wallet",
+      "expected": "mobile_money",
+      "predicted": "mobile_money"
+    },
+    {
+      "text": "My mobile wallet will not accept my PIN",
+      "expected": "mobile_money",
+      "predicted": "mobile_money"
+    },
+    {
+      "text": "I paid the shop but the merchant sees nothing",
+      "expected": "mobile_money",
+      "predicted": "mobile_money"
+    },
+    {
+      "text": "How can I reverse money sent to a stranger?",
+      "expected": "mobile_money",
+      "predicted": "mobile_money"
+    },
+    {
+      "text": "My problem is back",
+      "expected": "review",
+      "predicted": "review"
+    },
+    {
+      "text": "Do you have any jobs in Gweru?",
+      "expected": "review",
+      "predicted": "review"
+    },
+    {
+      "text": "Please change my postal address",
+      "expected": "review",
+      "predicted": "review"
+    },
+    {
+      "text": "I have an invoice issue and a failed wallet deposit",
+      "expected": "review",
+      "predicted": "review"
+    },
+    {
+      "text": "I would like to speak to someone",
+      "expected": "review",
+      "predicted": "review"
+    }
+  ]
+}

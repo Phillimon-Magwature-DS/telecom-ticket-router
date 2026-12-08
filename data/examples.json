@@ -1,0 +1,26 @@
+{
+  "network": {
+    "train": ["No signal anywhere in our street", "My calls keep dropping", "Network coverage disappeared in Gweru", "Mobile data is painfully slow", "The tower seems down for everyone", "I cannot connect to the internet on 4G", "Calls cut out halfway through", "My phone shows emergency calls only", "Internet connection keeps disconnecting", "No bars indoors or outside"],
+    "dev": ["There is no signal in our suburb", "Mobile internet is very slow today", "Every voice call drops after a minute"],
+    "test": ["The whole street has lost network coverage", "4G connects but internet pages crawl", "People cannot hear me when I call", "We have had zero bars in Mkoba all morning", "My phone loses signal on every call"]
+  },
+  "billing": {
+    "train": ["I was charged twice on my monthly bill", "Why did my airtime balance drop?", "Unexpected fee on my invoice", "Please explain this roaming charge", "My bill includes a service I cancelled", "Airtime deducted for an unknown subscription", "I want to dispute an incorrect charge", "My monthly invoice has the wrong total", "Airtime deductions keep happening overnight", "I paid my bill but it still appears overdue"],
+    "dev": ["An extra fee appeared on my bill", "Airtime disappeared without making calls", "Invoice shows a duplicate charge"],
+    "test": ["My invoice includes last month's payment again", "Why is my prepaid balance lower every morning?", "Please check the roaming fees on this bill", "I was billed for something I cancelled", "Someone deducted airtime twice for one SMS"]
+  },
+  "bundles": {
+    "train": ["My weekly data bundle has not activated", "How can I buy a WhatsApp bundle?", "What time does the night data package expire?", "I need to renew my weekly internet plan", "My bundle purchase did not appear", "Can I transfer unused megabytes?", "My data allocation is missing", "How many megabytes are left in my bundle?", "Please cancel automatic bundle renewal", "I bought a social media package but it is inactive"],
+    "dev": ["Where are the megabytes I bought?", "I need to cancel my weekly bundle", "My night package ended early"],
+    "test": ["My WhatsApp package expired before midnight", "Can my unused data roll over next week?", "I paid for 2GB but my allocation shows zero", "How do I stop bundle auto renewal?", "Where can I see my remaining megabytes?"]
+  },
+  "mobile_money": {
+    "train": ["My wallet transfer is pending", "Cash out at the agent failed", "I sent money to the wrong number", "Wallet deposit missing after cash in", "The merchant payment never reached the shop", "I need a reversal on a money transfer", "My wallet PIN is locked", "Agent withdrawal shows pending", "I cannot pay a merchant with my mobile wallet", "Money left my wallet but the recipient got nothing"],
+    "dev": ["A cash out failed at my agent", "Can I reverse a wallet transfer?", "My merchant payment is stuck"],
+    "test": ["The recipient is still waiting for the money I sent", "Cash in at the kiosk never reached my wallet", "My mobile wallet will not accept my PIN", "I paid the shop but the merchant sees nothing", "How can I reverse money sent to a stranger?"]
+  },
+  "review": {
+    "dev": ["Can somebody help?", "Do you sell laptops?", "I need both a wallet reversal and a bundle renewal", "Where is the nearest branch?"],
+    "test": ["My problem is back", "Do you have any jobs in Gweru?", "Please change my postal address", "I have an invoice issue and a failed wallet deposit", "I would like to speak to someone"]
+  }
+}
